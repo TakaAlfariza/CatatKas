@@ -12,6 +12,7 @@
 ```text
 catatkas/
 ├── .gitignore                               # Mengecualikan venv/, .env, db.sqlite3, media/, dan __pycache__/ dari Git
+├── README.md                                # Ringkasan proyek, daftar fitur, tools, dan cara menjalankan singkat
 ├── PRD.md                                   # Dokumen spesifikasi produk & arsitektur (referensi utama, tidak dihapus)
 ├── STRUKTUR_PROYEK.md                       # Dokumen peta folder, fungsi file, relasi antar-file & log perubahan
 ├── TUTORIAL_MENJALANKAN.md                  # Panduan lengkap instalasi Python, DB PostgreSQL/SQLite, migrasi, & server
@@ -193,3 +194,4 @@ flowchart LR
 | **2026-12-06 16:48 WIB** | **1)** Memisahkan rute aplikasi utama (`/`, wajib login database & logout langsung ke `/login/` tanpa kembali ke mode lokal) dan rute demo khusus (`/demo/`). **2)** Tautan demo pada `login.html` diarahkan ke `/demo/`. **3)** Merapikan Daftar Kategori Transaksi dengan 1 tombol **Ubah / Kelola Kategori** (`openManageCategoriesModal`) untuk mengedit & menghapus kategori dari satu modal terpusat. | `index.html`, `login.html`, `js/login.js`, `js/state/store.js`, `js/app.js`, `js/components/views.js`, `js/components/modals.js`, `backend/catatkas_project/urls.py`, `STRUKTUR_PROYEK.md` |
 | **2026-12-06 17:01 WIB** | Mengaktifkan **RapidOCR (`rapidocr-onnxruntime`)** di `backend/venv` dan `services/parsers.py` sebagai engine OCR otomatis tanpa installer sistem (dengan tetap mendukung Tesseract bila tersedia), serta meningkatkan parser nominal & kategori otomatis pada gambar struk dan `modals.js`. | `backend/requirements.txt`, `backend/finance/services/parsers.py`, `js/components/modals.js`, `STRUKTUR_PROYEK.md` |
 | **2026-12-06 17:29 WIB** | Inisialisasi repositori Git lokal (`main`) dan penambahan `.gitignore` untuk mengecualikan file sensitif/lingkungan lokal (`backend/.env`, `backend/venv/`, `backend/db.sqlite3`, `backend/media/`, `__pycache__/`) sebelum push ke GitHub. | `.gitignore`, `STRUKTUR_PROYEK.md` |
+| **2026-12-06 17:37 WIB** | Penambahan `README.md` ringkas berbahasa Indonesia (fitur utama, tools yang digunakan, dan cara menjalankan singkat) serta pembaruan dokumen ini. | `README.md`, `STRUKTUR_PROYEK.md` |
