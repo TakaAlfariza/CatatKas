@@ -1,0 +1,24 @@
+# Python & Virtual Environment
+backend/venv/
+venv/
+.venv/
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment Secrets & Local Database / Uploaded Media
+backend/.env
+.env
+backend/db.sqlite3
+*.sqlite3
+backend/media/
+
+# Logs & OS Files
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
