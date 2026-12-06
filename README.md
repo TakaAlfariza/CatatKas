@@ -18,3 +18,8 @@ Aplikasi web untuk mencatat arus kas pribadi, mengelola saldo di banyak dompet s
   Dilengkapi grafik proporsi pengeluaran, perbandingan arus kas 6 bulan, pencarian transaksi real-time, mode terang/gelap, halaman login (`/login/`), dan halaman demo offline terpisah (`/demo/`).
 
 ## Tools yang Digunakan
+
+- **Backend:** Python 3.12, Django 5
+- **Database:** PostgreSQL / SQLite (konfigurasi lewat `.env`)
+- **OCR & Pengolahan Gambar:** Pillow, RapidOCR (`rapidocr-onnxruntime`), PyTesseract
+- **Frontend:** HTML, Tailwind CSS, JavaScript, Chart.js
