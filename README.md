@@ -1,0 +1,20 @@
+# CatatKas
+
+Aplikasi web untuk mencatat arus kas pribadi, mengelola saldo di banyak dompet sekaligus, dan memantau batas anggaran bulanan agar pengeluaran harian tetap terkendali.
+
+## Fitur
+
+- **Dompet Virtual & Transfer Saldo**
+  Catat saldo dari berbagai sumber dana (Rekening Bank, E-Wallet, Uang Tunai, Investasi). Saldo diperbarui otomatis saat ada pemasukan, pengeluaran, edit/hapus transaksi, maupun transfer antar-dompet tanpa memengaruhi statistik pengeluaran bulanan.
+- **Pencatatan Transaksi & Kategori Kustom**
+  Mendukung pemasukan, pengeluaran, transfer, serta lampiran foto struk. Kategori transaksi dapat ditambah, diubah, dan dihapus sesuai kebutuhan masing-masing pengguna.
+- **Anggaran Bulanan & Peringatan Dini**
+  Atur batas pengeluaran per kategori per bulan dengan indikator progres otomatis: aman (`< 80%`), peringatan kuning (`80% - 99%`), dan melebihi batas (`>= 100%`) beserta banner peringatan di dasbor.
+- **Scan Struk Otomatis (OCR)**
+  Unggah foto struk belanja atau bukti QRIS untuk mengekstrak nama merchant, tanggal, dan nominal total langsung ke form transaksi sebelum disimpan.
+- **Impor & Ekspor CSV**
+  Unggah mutasi rekening dalam format `.csv` dengan pratinjau validasi baris sebelum masuk ke database, serta ekspor riwayat transaksi terfilter ke file `.csv`.
+- **Dasbor Grafik, Mode Gelap & Demo Terpisah**
+  Dilengkapi grafik proporsi pengeluaran, perbandingan arus kas 6 bulan, pencarian transaksi real-time, mode terang/gelap, halaman login (`/login/`), dan halaman demo offline terpisah (`/demo/`).
+
+## Tools yang Digunakan
