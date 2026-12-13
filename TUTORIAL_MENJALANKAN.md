@@ -101,13 +101,25 @@ Perintah `seed_demo` otomatis membuat akun demo (`raka_pratama` / `catatkas123`)
 
 ## Langkah 5 — Jalankan Server Backend + Frontend
 
+### Cara Paling Mudah (1-Klik di Windows)
+Klik dua kali file **`jalankan.bat`** di folder utama proyek (`catatkas\jalankan.bat`), atau jalankan dari PowerShell:
 ```powershell
-python manage.py runserver
+.\jalankan.bat
+```
+*(Cara ini otomatis memakai `backend\venv\Scripts\python.exe`, sehingga bebas dari error `ExecutionPolicy` atau salah folder.)*
+
+### Cara Manual dari Terminal
+Pastikan posisi terminal berada di folder `backend`, lalu jalankan:
+```powershell
+cd "c:\Users\USER\Documents\Project Web\catatkas\backend"
+.\venv\Scripts\python.exe manage.py runserver
 ```
 
 Setelah server berjalan, buka browser ke:
-- **Aplikasi CatatKas (Full-Stack):** http://127.0.0.1:8000/
-- **Django Admin (Superuser):** http://127.0.0.1:8000/admin/
+- **Aplikasi Utama (Database):** http://127.0.0.1:8000/
+- **Halaman Login:** http://127.0.0.1:8000/login/ (akun demo: `raka_pratama` / `catatkas123`)
+- **Mode Demo Offline:** http://127.0.0.1:8000/demo/
+- **Django Admin (Superuser):** http://127.0.0.1:8000/admin/ (`admin` / `admin123`)
 
 ---
 

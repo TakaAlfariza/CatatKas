@@ -1,6 +1,6 @@
 # Dokumentasi Struktur Proyek — CatatKas (Frontend & Backend)
 
-**Terakhir Diperbarui:** 6 Desember 2026, 17:01 WIB  
+**Terakhir Diperbarui:** 13 Desember 2026, 11:00 WIB  
 **Status Proyek:** Tahap 2 (Aktif Berjalan) — Aplikasi Database (`/`) terpisah penuh dari Mode Demo (`/demo/`), Halaman Login (`/login/`), OCR Aktif (`RapidOCR` / `Tesseract`), Backend Django + SQLite (`db.sqlite3`)  
 **Referensi Utama:** [PRD.md](./PRD.md)  
 **Panduan Setup & Menjalankan:** [TUTORIAL_MENJALANKAN.md](./TUTORIAL_MENJALANKAN.md)
@@ -16,6 +16,7 @@ catatkas/
 ├── PRD.md                                   # Dokumen spesifikasi produk & arsitektur (referensi utama, tidak dihapus)
 ├── STRUKTUR_PROYEK.md                       # Dokumen peta folder, fungsi file, relasi antar-file & log perubahan
 ├── TUTORIAL_MENJALANKAN.md                  # Panduan lengkap instalasi Python, DB PostgreSQL/SQLite, migrasi, & server
+├── jalankan.bat                             # Launcher 1-klik Windows untuk menjalankan migrasi & server Django
 ├── index.html                               # Entry point utama aplikasi dasbor CatatKas
 ├── login.html                               # Halaman Login & Daftar interaktif (page loader, showcase, spinner tombol)
 ├── assets/
@@ -195,3 +196,5 @@ flowchart LR
 | **2026-12-06 17:01 WIB** | Mengaktifkan **RapidOCR (`rapidocr-onnxruntime`)** di `backend/venv` dan `services/parsers.py` sebagai engine OCR otomatis tanpa installer sistem (dengan tetap mendukung Tesseract bila tersedia), serta meningkatkan parser nominal & kategori otomatis pada gambar struk dan `modals.js`. | `backend/requirements.txt`, `backend/finance/services/parsers.py`, `js/components/modals.js`, `STRUKTUR_PROYEK.md` |
 | **2026-12-06 17:29 WIB** | Inisialisasi repositori Git lokal (`main`) dan penambahan `.gitignore` untuk mengecualikan file sensitif/lingkungan lokal (`backend/.env`, `backend/venv/`, `backend/db.sqlite3`, `backend/media/`, `__pycache__/`) sebelum push ke GitHub. | `.gitignore`, `STRUKTUR_PROYEK.md` |
 | **2026-12-06 17:37 WIB** | Penambahan `README.md` ringkas berbahasa Indonesia (fitur utama, tools yang digunakan, dan cara menjalankan singkat) serta pembaruan dokumen ini. | `README.md`, `STRUKTUR_PROYEK.md` |
+| **2026-12-13 10:50 WIB** | Penambahan launcher 1-klik `jalankan.bat` agar server backend & frontend dapat dijalankan langsung tanpa error `Activate.ps1` ExecutionPolicy atau salah direktori, serta pembaruan `TUTORIAL_MENJALANKAN.md`. | `jalankan.bat`, `TUTORIAL_MENJALANKAN.md`, `STRUKTUR_PROYEK.md` |
+| **2026-12-13 11:00 WIB** | Pembaruan `README.md` berbahasa Indonesia (menambahkan cara cepat `jalankan.bat`), sinkronisasi dengan `origin/main` di GitHub (`TakaAlfariza/CatatKas`), dan push pembaruan ke GitHub. | `README.md`, `jalankan.bat`, `TUTORIAL_MENJALANKAN.md`, `STRUKTUR_PROYEK.md` |

@@ -26,6 +26,8 @@ Aplikasi web untuk mencatat arus kas pribadi, mengelola saldo di banyak dompet s
 
 ## Cara Menjalankan Singkat
 
+Jika sudah menyiapkan `backend/venv`, di Windows cukup klik dua kali **`jalankan.bat`** (atau jalankan `.\jalankan.bat` di terminal). Untuk setup awal dari nol:
+
 ```bash
 cd backend
 python -m venv venv
